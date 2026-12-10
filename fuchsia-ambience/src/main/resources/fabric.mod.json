@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "fuchsiaambience",
+  "version": "${version}",
+  "name": "Fuchsia Ambience",
+  "description": "Glowing purple star particles (some with shooting-star trails) drifting through the world around you.",
+  "authors": ["YOUR_NAME"],
+  "license": "MIT",
+  "icon": "assets/fuchsiaambience/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "main": ["com.fuchsiaambience.FuchsiaAmbience"],
+    "client": ["com.fuchsiaambience.FuchsiaAmbienceClient"]
+  },
+  "mixins": [
+    {
+      "config": "fuchsiaambience.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.2",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
